@@ -1,0 +1,24 @@
+# trained weights live on Hugging Face, never in git
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# data and caches
+starter/data/
+starter/results/
+.cache/
+part_d_rag/index/
+.smoke/
+
+# blind-test answer key: never look at it before labelling
+results/human_eval/diffusion_answer_key.json
+
+# python
+__pycache__/
+*.egg-info/
+.venv/
+.ruff_cache/
+.ipynb_checkpoints/
+.gradio/

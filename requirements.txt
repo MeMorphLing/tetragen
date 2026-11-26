@@ -1,0 +1,10 @@
+torch>=2.2
+transformers>=4.56
+datasets>=2.20
+diffusers>=0.30
+rouge-score>=0.1.2
+matplotlib>=3.8
+numpy>=1.26
+pillow>=10.0
+gradio>=4.40
+-e .
