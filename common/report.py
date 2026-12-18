@@ -10,7 +10,7 @@ from common.human_eval import MEMBERS
 from common.paths import METRICS, RESULTS
 from common.utils import read_json
 
-NA = "â€”"
+NA = "—"
 
 
 def load(part):
@@ -69,6 +69,7 @@ def build_tables(a, b, c, d) -> str:
         ["Image results", "Value"],
         [
             ["MAE few-label classifier: test accuracy", f(a.get("test_accuracy"))],
+            ["MAE probe on standardised features (MAE-paper protocol, extra)", f(a.get("test_accuracy_standardised"))],
             [
                 "VAE: test negative ELBO = reconstruction + KL (nats)",
                 f"{f(b.get('test_neg_elbo'), '.2f')} = {f(b.get('test_rec'), '.2f')} + {f(b.get('test_kl'), '.2f')}"

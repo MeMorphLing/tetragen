@@ -37,6 +37,22 @@ def top_confusions(cm: torch.Tensor, names, n: int = 5):
     ]
 
 
+def train_probe(f_train, y_train, f_test, log_name: str):
+    """nn.Linear(192, 10), cross-entropy, AdamW lr 1e-3, 200 epochs, all 160 images in one batch."""
+    probe = nn.Linear(CFG.enc_dim, CFG.n_classes).to(f_train.device)
+    opt = torch.optim.AdamW(probe.parameters(), lr=CFG.clf_lr)
+    log = EpochLog(LOGS / log_name)
+    for epoch in range(1, CFG.clf_epochs + 1):
+        loss = F.cross_entropy(probe(f_train), y_train)
+        opt.zero_grad(set_to_none=True)
+        loss.backward()
+        opt.step()
+        if epoch % 20 == 0 or epoch == CFG.clf_epochs:
+            log.add(epoch=epoch, loss=loss.item())
+    with torch.no_grad():
+        return probe, probe(f_test).argmax(1)
+
+
 def main():
     seed_everything(CFG.seed)
     device = get_device()
@@ -52,23 +68,20 @@ def main():
     f_test = extract_features(encoder, x_test, device)
     y_few, y_test_d = y_train[few].to(device), y_test.to(device)
 
-    probe = nn.Linear(CFG.enc_dim, CFG.n_classes).to(device)
-    opt = torch.optim.AdamW(probe.parameters(), lr=CFG.clf_lr)
-    log = EpochLog(LOGS / "mae_probe.json")
-    for epoch in range(1, CFG.clf_epochs + 1):  # all 160 images in one batch
-        loss = F.cross_entropy(probe(f_train), y_few)
-        opt.zero_grad(set_to_none=True)
-        loss.backward()
-        opt.step()
-        if epoch % 20 == 0 or epoch == CFG.clf_epochs:
-            log.add(epoch=epoch, loss=loss.item())
-
-    with torch.no_grad():
-        pred = probe(f_test).argmax(1)
+    # (1) primary result: linear probe on the raw mean-pooled features, exactly as in A.3
+    probe, pred = train_probe(f_train, y_few, f_test, "mae_probe.json")
     acc = (pred == y_test_d).float().mean().item()
     cm = confusion_matrix(y_test_d, pred, CFG.n_classes)
     per_class = (cm.diag().float() / cm.sum(1).clamp(min=1)).tolist()
     print(f"Few-label linear probe test accuracy: {acc:.4f} on {len(y_test)} images (chance 0.10)")
+
+    # (2) additional result: same probe after per-dimension standardisation of the features, i.e. the
+    # BatchNorm-without-affine that the MAE paper puts before its linear probe (He et al. 2022, App. A.2).
+    # Statistics come from the 160 labelled training features only; the classifier is still linear.
+    mu, sd = f_train.mean(0, keepdim=True), f_train.std(0, keepdim=True).clamp(min=1e-6)
+    _, pred_std = train_probe((f_train - mu) / sd, y_few, (f_test - mu) / sd, "mae_probe_standardised.json")
+    acc_std = (pred_std == y_test_d).float().mean().item()
+    print(f"Same probe on standardised features (MAE-paper protocol): {acc_std:.4f}")
 
     save_ckpt({"probe": probe.state_dict()}, CKPT / PROBE_NAME)
     confusion_matrix_plot(
@@ -80,6 +93,7 @@ def main():
     update_metrics(
         "part_a",
         test_accuracy=acc,
+        test_accuracy_standardised=acc_std,
         n_test=len(y_test),
         n_labelled=len(few),
         confusion_matrix=cm.tolist(),
