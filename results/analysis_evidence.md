@@ -15,6 +15,24 @@ Per-class accuracy (worst first): Highway 0.20, AnnualCrop 0.25, River 0.34, Res
 - epoch 1: rec 201.49 / 149.88, KL 14.87 / 16.84
 - epoch 30: rec 105.32 / 110.84, KL 23.68 / 22.75
 
+## E.5 Diffusion - characters misread in the blind test (truth: read as)
+
+- ttaa: kaaf
+- zwaad: faa
+- jeem: waw
+- haa2: twa
+- baa: noonghunna
+- haa3: hamza
+- zwaa: zaaa
+- cheey: jeem
+- taa: faa
+- waw: haa2
+- twa: ttaa
+- raa: alif
+- rhraa: raa
+- faa: noon
+- hamza: rhraa
+
 ## E.6 RAG - retrieval failures (no relevant abstract in the top 10)
 
 ### qid 4213: Is capmatinib effective for glioblastoma?

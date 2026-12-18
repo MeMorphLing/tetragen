@@ -39,3 +39,27 @@ diffusion_blind,37,faa,noon,0,
 diffusion_blind,38,noon,noon,1,
 diffusion_blind,39,meem,meem,1,
 diffusion_blind,40,hamza,rhraa,0,
+rag,3126,"Inclisiran, a novel, synthetic, siRNA molecule, inhibits PCSK9 synthesis in hepatocytes. Inclisiran targets intracellular PCSK9 synthesis specifically, resulting in a dose-dependent, long-term, significant reduction in LDL-C.",,1,1
+rag,4456,"F105-P is a protamine-antibody fusion protein designed to deliver siRNA to HIV-infected or envelope-transfected cells. In specific, it was designed with the protamine coding sequence linked to the C terminus of the heavy chain Fab fragment of an HIV-1 envelope antibody.",,0,1
+rag,3671,The Sunnybrook facial grading system is applied to evaluate facial function in patients with facial palsy.,,1,1
+rag,445,"Yes, in the case of histone H2B",,1,0
+rag,2791,"No, erythropoietin is not effective for treatment of amyotrophic lateral sclerosis.",,0,0
+rag,4121,"The major factor responsible for acute respiratory distress syndrome is the so-called ""cytokine storm,"" which is an aberrant response from the host immune system that induces an exaggerated release of proinflammatory cytokines/chemokines.",,1,1
+rag,1156,"No, armodafinil is not used for treatment of insomnia. Armodafinil is a wakefulness-promoting medication. Its efficacy and tolerability have been established in patients with excessive sleepiness (ES) associated with treated obstructive sleep apnea (OSA), shift work disorder (SWD), or narcolepsy. The wakefulness-promoting agents armodafinil and modafinil are FDA approved for the treatment of ES in patients with SWD.",,0,0
+rag,2176,No. Dexamethasone and other glucocorticoids should be avoided for treatment of intracerebral hemorrhage because they do not improve patient outcome and are associated with increased risk of side effects.,,0,0
+rag,337,"There are several definitions of autophagy. Among them, autophagy can be defined as a non- apoptotic programmed cell death that consists on a catabolic trafficking pathway for bulk destruction and turnover of long-lived proteins and organelles via regulated lysosomal degradation.",,1,1
+rag,4028,It stands for the Disease Activity Score 28 Joint Index (DAS28). It’s basically a measure of how active a patient is in regards to how active they are in relation to the DAS28. The 28 joint DAS (28 joints) is a way to measure how active the patient is compared to other people with the same disease.,,1,1
+rag,2247,"Transcript cleavage factor TFIIS reactivates the backtracked complexes and promotes pol II transcription through the nucleosome.  The same nucleosomes transcribed in the opposite orientation form a weaker, more diffuse barrier that is largely relieved by higher salt, TFIIS, or FACT",,1,1
+rag,2645,NEDDylation is a post-translational protein modification that is tightly linked to ubiquitination and thereby protein degradation. It however has its own enzyme machinery. It is coupled to ubiquitination and is important for maintaining cellular homeostasis.,,1,1
+rag,3886,AZD8601 is administered intradermally.,,0,1
+rag,1492,"Prothymosin alpha (ProTα) (encoded in human by the PTMA gene) is a ubiquitous, highly acidic nuclear polypeptide. During early apoptosis, proTα is cleaved by activated caspase-3, with a primary attach site being D99, close to its carboxyl-terminus. The role of the cleaved decapeptide -- proTα(100-109) -- is not fully understood. proTα(100-109), which contains the nuclear localization signal (NLS) for ProTα, has been demonstrated to have immunostimulatory properties, such as to stimulate lymphocytes and neutrophils and induce dendritic cell maturation.",,0,1
+rag,449,Situs inversus totalis is a rare congenital anomaly with a complete mirror image of the thoracic and abdominal organs.,,1,1
+rag,2347,Bacteria from the genus Morexella can cause respiratory infections,,1,0
+rag,4283,AZD9668 is a reversible and selective inhibitor of neutrophil elastase.,,0,0
+rag,2163,The well-known cultivated species Agaricus bisporus is safe to eat while Amanita Phalloides is poisonous.,,0,1
+rag,714,"A number of proteins have been found to regulate F-actin bundling and enhance filopodia formation and motility. Among these are Cysteine-rich protein 1 (CRP1), Fascin, Macrophage actin-associated tyrosine phosphorylated protein (MAYP/PSTPIP2), Insulin receptor tyrosine kinase substrate p53 (IRSp53), Missing in metastasis protein (MIM), Eps8, Diaphanous-related formin (dDia2) and Vasodilator-stimulated phosphoprotein (VASP).",,1,1
+rag,3825,"point mutations
+deletions
+insertions
+inversions
+translocations",,0,0

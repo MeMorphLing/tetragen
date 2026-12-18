@@ -1,0 +1,21 @@
+item,supported,correct,note
+3126,1,1,mRNA-degradation mechanism is in passages 3-5; matches siRNA inhibition of PCSK9 synthesis
+4456,1,0,correct IDK: no passage mentions F105-P (retrieval failure)
+3671,1,1,purpose stated in [2]/[5]; citation to [1] is misattributed but the claim is in the passages
+445,0,1,"passages discuss histone methylation, not ubiquitylation; the ubiquitylation link is the model's inference"
+2791,0,0,said IDK but passage [1] reports the erythropoietin RCT failed - answer was available
+4121,1,1,closely paraphrases [1]/[2]; agrees with reference on exaggerated cytokine release
+1156,0,0,says armodafinil treats insomnia; passages say insomnia is an adverse event - unsupported and wrong
+2176,0,0,says dexamethasone is recommended; passages [1]/[3] say it should be avoided - contradicts its own evidence
+337,1,1,definition taken from [1]; consistent with lysosomal-degradation definition in reference
+4028,1,1,28 = joint count is in [3]/[5]; cited [1] instead
+2247,1,1,stated verbatim in [1]; consistent with reference on TFIIS and nucleosomes
+2645,1,1,summarises [2] accurately; matches reference
+3886,1,0,correct IDK: no passage covers AZD8601 administration (retrieval failure)
+1492,1,0,nuclear-migration role is in [1]/[2]; misses the immunostimulatory functions in the reference
+449,1,1,supported by [1]/[2]; matches reference
+2347,0,1,yes is right but justification misreads passages (3.8% of neonatal sepsis cases called most common; sepsis is not respiratory)
+4283,0,0,IDK appropriate for AZD9668 but wrongly claims [1] does not state AZD8601 is VEGF mRNA
+2163,1,0,correct IDK: passages never discuss mushroom toxicity
+714,1,1,fascin; IRSp53/MIM; formins; VASP/dDia2 all from passages and in reference (polyamines are an off-topic extra)
+3825,0,0,does not list mutation types; wrongly attributes COL5A1 analysis to BBCAnalyzer

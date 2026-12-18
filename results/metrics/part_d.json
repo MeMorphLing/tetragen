@@ -73,5 +73,12 @@
     "idk_rate": 0.14,
     "answers_with_citation": 0.9883720930232558
   },
-  "prompt_version": "v2"
+  "prompt_version": "v2",
+  "human": {
+    "claude": {
+      "supported": 13,
+      "correct": 11,
+      "n": 20
+    }
+  }
 }
