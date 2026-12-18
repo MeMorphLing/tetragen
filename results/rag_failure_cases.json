@@ -1,0 +1,505 @@
+[
+  {
+    "qid": 4213,
+    "question": "Is capmatinib effective for glioblastoma?",
+    "relevant_ids": [
+      31776899
+    ],
+    "answer": "Yes, capmatinib has shown some promise in treating glioblastoma. It received first global approval in May 2020 for the treatment of adult patients with metastatic non-small cell lung cancer who have a mutation that leads to MET exon 14 skipping, as detected by an FDA-approved test. [3]",
+    "reference": "No. Combination of capmatinib buparlisib resulted in no clear activity in patients with recurrent PTEN-deficient glioblastoma.",
+    "idk": false,
+    "cited": [
+      3
+    ],
+    "passages": [
+      {
+        "n": 1,
+        "pid": 18366283,
+        "score": 0.6805,
+        "relevant": false,
+        "text": "safety and efficacy of Gliadel in the management of glioblastoma. From these results, Gliadel is currently approved for use in patients with recurrent glioblastoma as an adjunct to surgery and in newly diagnosed patients with high-grade glioma as an adjunct to surgery and radiation. Other promising advances in the use of locally delivered chemotherapy for CNS malignancies, including Gliadel for brain metastases and combination therapies with systemic or biologic agents, are discussed."
+      },
+      {
+        "n": 2,
+        "pid": 18035958,
+        "score": 0.6611,
+        "relevant": false,
+        "text": "one of the few treatment modalities to demonstrate a statistical benefit in patients with malignant glioma. These new FDA approved drugs advanced the treatment of malignant glioma, but more progress is needed. Patients require improvements in chemotherapy, surgery, radiotherapy, molecular targeted therapy, immunotoxin using the convection-enhanced delivery and more."
+      },
+      {
+        "n": 3,
+        "pid": 32557339,
+        "score": 0.6591,
+        "relevant": false,
+        "text": "Capmatinib (Tabrecta™) is an oral, small molecule mesenchymal-epithelial transition (MET) inhibitor being developed by Novartis Oncology, under a license from Incyte Corporation, for the treatment of lung cancer. Capmatinib targets and selectively binds to MET, including the mutant variant produced by exon 14 skipping, and inhibits cancer cell growth driven by the mutant MET variant. In May 2020, oral capmatinib received its first global approval in the USA for the treatment of adults with metastatic non-small cell lung cancer (NSCLC) whose tumours have a mutation that leads to MET exon 14 skipping, as detected by an FDA-approved test. Clinical development for the treatment of glioblastoma, liver cancer, malignant melanoma, breast cancer, colorectal cancer, head and neck cancer and solid tumours is ongoing in several countries. This article summarizes the milestones in the development of capmatinib leading to its first approval."
+      },
+      {
+        "n": 4,
+        "pid": 22413865,
+        "score": 0.6552,
+        "relevant": false,
+        "text": "anti-integrin-based approaches, for example, cilengitide, represent alternative strategies. EXPERT OPINION: Enzastaurin and cediranib failed in randomized Phase III trials in recurrent glioblastoma, aflibercept in Phase II. By contrast, bevacizumab was conditionally approved in many countries. Recently completed Phase III trials for bevacizumab and cilengitide in the first-line setting will define the future role of these agents. This intense clinical trial activity reflects the hope that antiangiogenic agents will become part of the limited therapeutic options for glioblastoma."
+      },
+      {
+        "n": 5,
+        "pid": 23363814,
+        "score": 0.6549,
+        "relevant": false,
+        "text": "grade 3/4 glioma receiving EIACs. RESULTS: The six-month progression-free survival (PFS) rates in phase II (n = 41) were 0% and 15% in the PTEN/EGFRvIII-positive and PTEN/EGFRvIII-negative cohorts, respectively, leading to early termination. Two patients (5%) had a partial response and 14 patients (34%) had stable disease lasting 8 or more weeks. In phase I (n = 34), the MTR was not reached. On the basis of pharmacokinetic and safety review, a regimen of pazopanib 600 mg plus lapatinib 1,000 mg, each twice daily, was considered safe. Concomitant EIACs reduced exposure to pazopanib and lapatinib. CONCLUSIONS: The antitumor activity of this combination at the phase II dose tested was limited. Pharmacokinetic data indicated that exposure to lapatinib was subtherapeutic in the phase II evaluation. Evaluation of intratumoral drug delivery and activity may be essential for hypothesis-testing trials with targeted agents in malignant glioma."
+      }
+    ]
+  },
+  {
+    "qid": 4456,
+    "question": "What is F105-P?",
+    "relevant_ids": [
+      15908939
+    ],
+    "answer": "I don't know. [1] does not provide information about F105-P.",
+    "reference": "F105-P is a protamine-antibody fusion protein designed to deliver siRNA to HIV-infected or envelope-transfected cells. In specific, it was designed with the protamine coding sequence linked to the C terminus of the heavy chain Fab fragment of an HIV-1 envelope antibody.",
+    "idk": true,
+    "cited": [
+      1
+    ],
+    "passages": [
+      {
+        "n": 1,
+        "pid": 26058333,
+        "score": 0.3868,
+        "relevant": false,
+        "text": "p.G356D in the 9th exon and the second allele c.983G>A; p.G328E in the 8th exon of ACVR1. The most common recurrent allele c.617 G>A; p.R206H is also the most common in Indian patients with FOP."
+      },
+      {
+        "n": 2,
+        "pid": 24214964,
+        "score": 0.3543,
+        "relevant": false,
+        "text": "'Gene' section is designed to visualize the mutation information of a driver gene in five different aspects. Moreover, a 'Meta-Analysis' function is provided so researchers may identify driver genes in customer-defined samples. The novel driver genes/mutations identified hold potential for both basic research and biotech applications."
+      },
+      {
+        "n": 3,
+        "pid": 30258093,
+        "score": 0.3417,
+        "relevant": false,
+        "text": "with a genetic mutation of cholesterol transporting protein NPC1, exhibited strong and fast FP-5 signal in the endo/lysosomal compartment, co-localizing with filipin staining of cholesterol. Hence, FP-5 has high potential as a new probe for monitoring cholesterol trafficking and its disorders."
+      },
+      {
+        "n": 4,
+        "pid": 23943237,
+        "score": 0.3377,
+        "relevant": false,
+        "text": "no impact on studied parameters, the p.Trp158Leu (W158L), p.Arg88Gly (R88G), and p.Asn185Asp (N185D) mutations caused an iron export defect and were classified as loss-of-function mutations. The p.Gly204Ser (G204S) mutation induced a gain of FPN function. Functional studies are useful to determine whether or not a FPN gene mutation found in an iron overloaded patient is deleterious and to characterize its biological impact, especially when family studies are not fully informative and/or additional confounding factors may affect bio-clinical expression."
+      },
+      {
+        "n": 5,
+        "pid": 29059618,
+        "score": 0.3357,
+        "relevant": false,
+        "text": "the luciferase reporter under the control of STAT5 response elements. After careful optimization, we demonstrate the excellent specificity, precision, accuracy and linearity of the established RGA. Our study also proves that the assay is superior on precision, sensitivity and assay simplicity to the anti-proliferation assay. The established RGA is also applicable to another anti-IL-5Rα mAb. These results show for the first time that this novel RGA, based on the IL-5-IL-5R-STAT5 pathway, can be a valuable supplement to the anti-proliferation assay and employed in the bioactivity determination of anti-IL-5/anti-IL-5Rα biotherapeutics."
+      }
+    ]
+  },
+  {
+    "qid": 3807,
+    "question": "Which main viral protein is targeted by the drug remdesivir?",
+    "relevant_ids": [
+      30275474,
+      29511076
+    ],
+    "answer": "Remdesivir primarily targets MRP4, OATP1B1/1B3, MATE1, and OCT1 transporters [1], which play roles in drug metabolism and liver function. These transporters are critical for the functioning of these transporters, making them potential drug targets for treating diseases such as COVID-19. [1]",
+    "reference": "Viral Susceptibility to the Antiviral Remdesivir (GS-5734) Is Mediated by the Viral Polymerase and the Proofreading Exoribonuclease.",
+    "idk": false,
+    "cited": [
+      1,
+      1
+    ],
+    "passages": [
+      {
+        "n": 1,
+        "pid": 34497279,
+        "score": 0.6486,
+        "relevant": false,
+        "text": "a similar inhibitory pattern, also inhibiting OCT1. Remdesivir strongly inhibited MRP4, OATP1B1/1B3, MATE1 and OCT1. Favipiravir had no significant effect on any of these transporters. Since both general drug metabolism and drug-induced liver toxicity are strongly dependent on the functioning of these transporters, the various interactions reported here may have important clinical relevance in the drug treatment of this viral disease and the existing co-morbidities."
+      },
+      {
+        "n": 2,
+        "pid": 33555378,
+        "score": 0.5863,
+        "relevant": false,
+        "text": "The Covid-19 pandemic is highly contagious and has spread rapidly across the globe. To date there have been no specific treatment options available for this life-threatening disease. During this medical emergency, target-based drug repositioning/repurposing with a continuous monitoring and recording of results is an effective method for the treatment and drug discovery. This review summarizes the recent findings on COVID-19, its genomic organization, molecular evolution through phylogenetic analysis and has recapitulated the drug targets by analyzing the viral molecular machinery as drug targets and repurposing of most frequently used drugs worldwide and their therapeutic applications in COVID-19. Data from solidarity trials have shown that the treatment with Chloroquine, hydroxychloroquine and lopinavir-ritonavir had no effect in reducing the mortality rate and also had adverse side effects. Remdesivir, Favipiravir and Ribavirin might be a safer therapeutic option for COVID-19. Recent clinical trial has revealed that dexamethasone and convalescent plasma treatment can reduce"
+      },
+      {
+        "n": 3,
+        "pid": 34535038,
+        "score": 0.5809,
+        "relevant": false,
+        "text": "The proverb \"Old is gold\" is applicable in drug discovery and the proverb \"All that Glitters is not Gold\" is also appropriate. In the COVID-19 era, there has been a race for drugs to be effective against SARS-CoV-2. There are reports about the uses of Remdesivir and Favipiravir as existing antivirals against virus but none have been conclusive so far. In the attempts for innovations, the combination of drugs is also under trials. Therefore, we used the density functional theory method and quantum theory of atoms in molecules to investigate drug-drug interactions involving Remdesivir and Favipiravir. The computed parameters were related to the antiviral actions of both drugs together. The results indicate enhanced antiviral activity and it will be worthy to consider additional investigations with the combination of these two drugs."
+      },
+      {
+        "n": 4,
+        "pid": 23102969,
+        "score": 0.5802,
+        "relevant": false,
+        "text": "In mammalian cells, proteins involved in mRNA silencing and degradation localize to discrete cytoplasmic foci called processing or P-bodies. Here we show that microscopically visible P-bodies are greatly diminished following West Nile viral infection, but the component proteins are not depleted. On the other hand, many P-body components including LSM1, GW182, DDX3, DDX6 and XRN1, but not others like DCP1a and EDC4 are recruited to the viral replication sites, as evidenced by their colocalization at perinuclear region with viral NS3. Kinetic studies suggest that the component proteins are first released from P-bodies in response to WNV infection within 12 h post-infection, followed by recruitment to the viral replication sites by 24-36 h post-infection. Silencing of the recruited proteins individually with siRNA interfered with viral replication to varying extents suggesting that the recruited proteins are required for efficient viral replication. Thus, the P-body proteins might provide novel drug targets for inhibiting"
+      },
+      {
+        "n": 5,
+        "pid": 25595799,
+        "score": 0.5777,
+        "relevant": false,
+        "text": "The Paramyxoviridae family includes many viruses that are pathogenic in humans, including parainfluenza viruses, measles virus, respiratory syncytial virus, and the emerging zoonotic Henipaviruses. No effective treatments are currently available for these viruses, and there is a need for efficient antiviral therapies. Paramyxoviruses enter the target cell by binding to a cell surface receptor and then fusing the viral envelope with the target cell membrane, allowing the release of the viral genome into the cytoplasm. Blockage of these crucial steps prevents infection and disease. Binding and fusion are driven by two virus-encoded glycoproteins, the receptor-binding protein and the fusion protein, that together form the viral \"fusion machinery.\" The development of efficient antiviral drugs requires a deeper understanding of the mechanism of action of the Paramyxoviridae fusion machinery, which is still controversial. Here, we review recent structural and functional data on these proteins and the current understanding of the mechanism of"
+      }
+    ]
+  },
+  {
+    "qid": 4212,
+    "question": "Describe Full Spectrum of Intolerance to Loss-of-function (FUSIL)",
+    "relevant_ids": [
+      32005800
+    ],
+    "answer": "I don't know.",
+    "reference": "Full Spectrum of Intolerance to Loss-of-function (FUSIL) is a cross-species gene classification across the full spectrum of mutations in genes of unknown function. FUSIL has been proposed as a method to identify potentially pathogenic variants in genes not previously associated with rare diseases.",
+    "idk": true,
+    "cited": [],
+    "passages": [
+      {
+        "n": 1,
+        "pid": 19822515,
+        "score": 0.3461,
+        "relevant": false,
+        "text": "be dose dependent, and both peak drug concentration and total cumulative dose determine its occurrence. Genetic variations such as polymorphic abnormality of TYMS are potential causative factors for a significant portion of serious adverse reactions to 5-FU-based therapy."
+      },
+      {
+        "n": 2,
+        "pid": 30095537,
+        "score": 0.3416,
+        "relevant": false,
+        "text": "sensory processing resulting in sensory misperception, including migraine, persistent perceptual postural dizziness, and tinnitus, which overlap with VSS. Elucidation of abnormality in one defined syndrome may provide a path forward for investigating all."
+      },
+      {
+        "n": 3,
+        "pid": 23567359,
+        "score": 0.3325,
+        "relevant": false,
+        "text": "Food intolerance is a common complaint amongst patients with functional gastrointestinal (GI) disorders (FGIDs), including those with irritable bowel syndrome (IBS), functional dyspepsia, as well as gastroesophageal reflux disease. Although there has been a longstanding interest in the possible role of food allergy in IBS, there are limited data supporting the association. However, the prevalence of food allergy is sufficiently high that patients with FGID may also have food allergies or hypersensitivities. Food intolerances or sensitivities are reactions to foods, which are not due to immunological mechanisms. Lactose intolerance is common in the general population and can mimic symptoms of FGID or coexist with FGID. As discussed in other articles in this series, other carbohydrate intolerances may be responsible for symptom generation in patients with IBS and perhaps other FGIDs. There is a great interest in the role of a major dietary protein, gluten, in the production of symptoms that"
+      },
+      {
+        "n": 4,
+        "pid": 15947963,
+        "score": 0.3277,
+        "relevant": false,
+        "text": "Fuchs uveitis syndrome (FUS) is typically a unilateral, chronic, low-grade inflammation of the anterior segment which manifests in young adulthood. It is underdiagnosed because of its variable clinical spectrum. Although it can mimic various forms of anterior uveitis, it is important to make the correct diagnosis, based on clinical grounds, because both the management and prognosis differ from those of other uveitides. While its etiology remains unknown, it is possible that the disease has multiple causes that lead through different pathogenic mechanisms to the same clinical entity. Although many patients do not require treatment, it is not a benign condition, as often perceived. The high incidence of glaucoma makes it mandatory that all patients with FUS should be screened at regular intervals, even if they are not being actively treated and are relatively asymptomatic."
+      },
+      {
+        "n": 5,
+        "pid": 9005271,
+        "score": 0.3198,
+        "relevant": false,
+        "text": "health problems. Principal factor analysis yielded 6 syndrome factors, explaining 71% of the variance. Dichotomized syndrome indicators identified the syndromes in 63 veterans (25%). Syndromes 1 (\"impaired cognition,\" characterized by problems with attention, memory, and reasoning, as well as insomnia, depression, daytime sleepiness, and headaches), 2 (\"confusion-ataxia,\" characterized by problems with thinking, disorientation, balance disturbances, vertigo, and impotence), and 3 (\"arthro-myo-neuropathy,\" characterized by joint and muscle pains, muscle fatigue, difficulty lifting, and extremity paresthesias) represented strongly clustered symptoms; whereas, syndromes 4 (\"phobia-apraxia\"), 5 (\"fever-adenopathy\"), and 6 (\"weakness-incontinence\") involved weaker clustering and mostly overlapped syndromes 2 and 3. Veterans with syndrome 2 were 12.5 times (95% confidence interval, 3.5-44.8) more likely to be unemployed than those with no health problems. A psychological profile, found in 48.4% of those with the syndromes, differed from posttraumatic stress disorder, depression, somatoform disorder, and malingering. CONCLUSION: These findings support the hypothesis that clusters of symptoms"
+      }
+    ]
+  },
+  {
+    "qid": 3829,
+    "question": "Is there any role of genotoxic pks + E. coli in cancer?",
+    "relevant_ids": [
+      32106218
+    ],
+    "answer": "Yes, genotoxic pks + E. coli have been linked to an increased risk of developing gastric cancer. [2]",
+    "reference": "Yes. Genotoxic pks and E. Coli are known to cause mutations in the DNA of cells, which can lead to cancer.",
+    "idk": false,
+    "cited": [
+      2
+    ],
+    "passages": [
+      {
+        "n": 1,
+        "pid": 11075932,
+        "score": 0.5526,
+        "relevant": false,
+        "text": "of a cellular protein(s) in E. coli resulted in growth arrest. Several clones from an E. coli genomic library were found to suppress the lethal effect when co-expressed with pkn2. Four out of seven multi-copy suppressors were identified to encode HU, (3 for HUalpha and 1 for HUB) a histone-like DNA binding protein. Purified HUalpha was found to be specifically phosphorylated by Pkn2 at Thr-59, and the phosphorylated HUalpha became unable to bind to DNA, suggesting that the phosphorylation of endogenous HU proteins by Pkn2 contributed at least in part to the lethal effect in E. coli. The present method termed the STEK method (Suppressors of Toxic Effects of Kinases) may be widely used for the substrate identification not only for prokaryotic protein Ser/Thr kinases but also for eukaryotic kinases."
+      },
+      {
+        "n": 2,
+        "pid": 24296136,
+        "score": 0.5487,
+        "relevant": false,
+        "text": "were genotoxic. Seventy five percent indicated intermediate and 15% were highly genotoxic. There was a different sex-related distribution. Genotoxicity was positively correlated to the total lipid intake in females and to the bifidobacteria/total bacteria count ratio in male volunteers. These results demonstrate that the majority of FW samples isolated from free-living Italian people show intermediate level of genotoxicity and sustain a relation between this possible non-invasive marker of colorectal cancer risk with both dietary habits and colonic ecosystem."
+      },
+      {
+        "n": 3,
+        "pid": 9196252,
+        "score": 0.5389,
+        "relevant": false,
+        "text": "BACKGROUND: Infection with Helicobacter pylori induces chronic gastritis in virtually all infected persons, and such gastritis has been associated with an increased risk of developing gastric cancer. This risk is further enhanced with cagA+ (positive for cytotoxin-associated gene A) H. pylori strains and may be a consequence of induced gastric cell proliferation and/or alteration in apoptosis (programmed cell death) in the gastric epithelium. PURPOSE: To determine whether the H. pylori cagA genotype and another virulence-related characteristic, the vacA (vacuolating cytotoxin A) s1a genotype, differentially affect epithelial cell proliferation, apoptosis, and the histologic parameters of inflammation and injury, we quantitated these characteristics in infected and uninfected persons. METHODS: Fifty patients underwent upper gastrointestinal endoscopy, and biopsy specimens were taken. Apoptotic cells in the specimens were quantitated after terminal deoxynucleotidyl transferase labeling of DNA fragments with digoxigenin-deoxyuridine triphosphate; epithelial cell proliferation was scored by immunohistochemical analysis of the proliferation-associated antigen Ki-67. Antibodies"
+      },
+      {
+        "n": 4,
+        "pid": 29432909,
+        "score": 0.5167,
+        "relevant": false,
+        "text": "Helicobacter Pylori (H. pylori) is a gram-negative bacteria infecting numerous people all over the world. It has been established that H. pylori play an important role in pathogenesis of gastritis, peptic ulcer and gastric cancer. Pathogenic features of this bacterium are mainly attributes to the existence of pathogenic islands (PAI) genes. The most known genes in these islands are cytotoxin-associated gene A (CagA) and vacuolating cytotoxin gene (VacA). Most studies demonstrated various frequency of CagA and VacA in patient with peptic ulcer or gastritis in different countries. This variation in CagA and VacA frequency may be due to the capability of this bacterium to be genetically versatile and can alter the expression of these genes with geographic diversity. Although H. pylori infection is not usually associated with any clinical symptoms, but sometimes leads to inflammation in gastrointestinal system and resulted in peptic ulcer and gastric cancer. In this regard, this"
+      },
+      {
+        "n": 5,
+        "pid": 23245695,
+        "score": 0.5144,
+        "relevant": false,
+        "text": "Cisplatin is currently used in tumor chemotherapy to induce the death of malignant cells through blockage of DNA replication. It is a commonly used chemotherapeutic agent binding mono- or bifunctionally to guanines in DNA. Escherichia coli K12 mutant strains deficient in nucleotide excision repair (NER) were submitted to increasing concentrations of cisplatin, and the results revealed that uvrA and uvrB mutants are sensitive to this agent, while uvrC and cho mutants remain as the wild type strain. The time required for both gene expression turn-off and return to normal weight DNA in wild-type E. coli was not accomplished even after 4 h post-treatment with cisplatin, while the same process takes place within 1.5 h after ultraviolet radiation (UV). Besides, a heavily damaging action of cisplatin can be seen not only by persistent nicks on genomic DNA, but also by NER gene expression exceeding manifold that seen after equivalent lethal doses"
+      }
+    ]
+  },
+  {
+    "qid": 2630,
+    "question": "Is there any role of interleukin-11 in cardiovascular fibrosis?",
+    "relevant_ids": [
+      29160304
+    ],
+    "answer": "I don't know. [1] does not provide information about interleukin-11's role in cardiovascular fibrosis. [2] mentions interleukin-17, which is related to fibrosis but not specifically interleukin-11. [3] discusses interstitial lung disease and does not mention interleukin-11.",
+    "reference": "Yes. Interleukin 11 (IL11) upregulation is the dominant transcriptional response to TGFB1 exposure and required for its profibrotic effect. IL11 and its receptor (IL11RA) are expressed specifically in fibroblasts where they drive non-canonical, ERK-dependent autocrine signalling that is required for fibrogenic protein synthesis. In mice, fibroblast-specific Il11 transgene expression or Il11 injection causes heart and kidney fibrosis and organ failure whereas genetic deletion of Il11ra1 is protective against disease. Thus, inhibition of IL11 prevents fibroblast activation across organs and species in response to a range of important pro-fibrotic stimuli.",
+    "idk": true,
+    "cited": [
+      1,
+      2,
+      3
+    ],
+    "passages": [
+      {
+        "n": 1,
+        "pid": 7774871,
+        "score": 0.5786,
+        "relevant": false,
+        "text": "The cardiac cytoskeleton and the extracellular matrix play an essential role for maintaining cellular integrity and function of the myocardium. The network of microtubules and intermediate filaments are disrupted by the inflammatory reaction which depends on resident cells (myocytes, fibroblasts, endothel cells) and on systemic cells (granulocytes, macrophages, monocytes, lymphocytes). Changes in the cardiac cytoskeleton and the extracellular matrix may affect contractile function, since the cytoskeleton organizes the intra- and intercellular architecture. The inflammation in heart disease and the induction of fibrosis are mediated by cytokines and growth factors derived from fibroblast activation and from the B- and T-cell activity. A possible connecting link for the induction of fibrosis is the presentation of the myocardial antigens to the immune system and its subsequent cellular and humoral autoreactive response (Figure 1). Different autoantibodies to sarcolemmal and myolemmal antigens, to laminin, to extracellular matrix proteins, to the collagens and to myofibrils were"
+      },
+      {
+        "n": 2,
+        "pid": 18310510,
+        "score": 0.5552,
+        "relevant": false,
+        "text": "We investigated the expression of the proinflammatory cytokine interleukin (IL)-17 in cardiac fibroblasts and its induction by high glucose (HG). Our results show that primary mouse cardiac fibroblasts (mCFs) secrete low basal levels of IL-17 and that HG (25 mM D-glucose) as opposed to low glucose (5 mM D-glucose + 20 mM mannitol) significantly enhances its secretion. HG induces IL-17 mRNA expression by both transcriptional and posttranscriptional mechanisms. HG induces phosphoinositide 3- kinase [PI3K; inhibited by adenoviral (Ad).dominant negative (dn)PI3Kp85], Akt (inhibited by Ad.dnAkt1), and ERK (inhibited by PD-98059) activation and induces IL-17 expression via PI3K-->Akt-->ERK-dependent signaling. Moreover, mCFs express both IL-17 receptors A and C, and although IL-17RA is upregulated, HG fails to modulate IL-17RC expression. Furthermore, IL-17 stimulates net collagen production by mCFs. Pretreatment with the phytoalexin resveratrol blocks HG-induced PI3K-, Akt-, and ERK-dependent IL-17 expression. These results demonstrate that 1) cardiac fibroblasts express IL-17 and its receptors;"
+      },
+      {
+        "n": 3,
+        "pid": 31423560,
+        "score": 0.5468,
+        "relevant": false,
+        "text": "Interstitial lung disease (ILD) is a common manifestation of systemic autoimmune diseases and a leading cause of death in these patients. A proportion of patients with autoimmune ILDs develop a progressive fibrosing form of ILD, characterized by increasing fibrosis on high-resolution computed tomography, worsening of lung function, and early mortality. Autoimmune disease-related ILDs have a variable clinical course and not all patients will require treatment, but all patients should be monitored for signs of progression. Apart from systemic sclerosis-associated ILD, the limited evidence to support the efficacy of immunosuppression as a treatment for ILDs is based mainly on small retrospective series and expert opinion. Non-clinical data suggest that there are commonalities in the mechanisms that drive progressive fibrosis in ILDs with an immunological trigger as in other forms of progressive fibrosing ILD. This suggests that nintedanib and pirfenidone, drugs known to slow disease progression in patients with idiopathic pulmonary fibrosis,"
+      },
+      {
+        "n": 4,
+        "pid": 26039104,
+        "score": 0.5398,
+        "relevant": false,
+        "text": "RATIONALE: Increased abundance and stiffness of the extracellular matrix, in particular collagens, is a hallmark of idiopathic pulmonary fibrosis (IPF). FK506-binding protein 10 (FKBP10) is a collagen chaperone, mutations of which have been indicated in the reduction of extracellular matrix stiffness (e.g., in osteogenesis imperfecta). OBJECTIVES: To assess the expression and function of FKBP10 in IPF. METHODS: We assessed FKBP10 expression in bleomycin-induced lung fibrosis (using quantitative reverse transcriptase-polymerase chain reaction, Western blot, and immunofluorescence), analyzed microarray data from 99 patients with IPF and 43 control subjects from a U.S. cohort, and performed Western blot analysis from 6 patients with IPF and 5 control subjects from a German cohort. Subcellular localization of FKBP10 was assessed by immunofluorescent stainings. The expression and function of FKBP10, as well as its regulation by endoplasmic reticulum stress or transforming growth factor-β1, was analyzed by small interfering RNA-mediated loss-of-function experiments, quantitative reverse transcriptase-polymerase chain reaction,"
+      },
+      {
+        "n": 5,
+        "pid": 21212673,
+        "score": 0.5333,
+        "relevant": false,
+        "text": "and 46% moderate DD in CD group). IVA also reduced atrial fibrosis (p = 0.027), ventricular fibrosis (p = 0.0002) and ventricular collagen type I (p = 0.0042). IVA decreased plasma angiotensin II levels (p = 0.042), and both angiotensin II and aldosterone levels were correlated with HR (p = 0.038 and 0.008). CONCLUSION: Selective HR reduction with IVA reduces DD and cardiac fibrosis in hypercholesterolemic rabbits. These beneficial effects of IVA support testing pure HR reduction in patients with diastolic heart failure."
+      }
+    ]
+  },
+  {
+    "qid": 3970,
+    "question": "Does erenumab target the calcitonin gene-related peptide?",
+    "relevant_ids": [
+      30651064
+    ],
+    "answer": "Yes, erenumab targets the calcitonin gene-related peptide. [1], [4]",
+    "reference": "No, erenumab targets the calcitonin gene-related peptide receptor.",
+    "idk": false,
+    "cited": [
+      1,
+      4
+    ],
+    "passages": [
+      {
+        "n": 1,
+        "pid": 29697153,
+        "score": 0.6902,
+        "relevant": false,
+        "text": "peptide-focused research led to development of the \"gepant\" small-molecule calcitonin gene-related peptide receptor blockers. Positive efficacy reports concerning the gepants have been tempered by safety findings which led to the discontinuation of some of these agents. Currently, there is considerable excitement regarding monoclonal antibodies against calcitonin gene-related peptide (eptinezumab, galcanezumab, fremanezumab) and the calcitonin gene-related peptide receptor (erenumab). To date, these monoclonal antibodies have shown promising efficacy in clinical trials, with no major safety concerns. If ongoing long-term studies show that their efficacy can be maintained, this may herald a new era for effective antimigraine therapies."
+      },
+      {
+        "n": 2,
+        "pid": 29406534,
+        "score": 0.6697,
+        "relevant": false,
+        "text": "Erratum: Calcitonin gene-related peptide receptor as a novel target for the management of people with episodic migraine: current evidence and safety profile of erenumab [Corrigendum]."
+      },
+      {
+        "n": 3,
+        "pid": 31284729,
+        "score": 0.6492,
+        "relevant": false,
+        "text": "along with the vasoconstrictor responses to dihydroergotamine, were modified by erenumab. RESULTS: Calcitonin gene-related peptide induced concentration-dependent vasodilatory responses in all vessels studied that were significantly antagonised by erenumab. In human internal mammary arteries from cardiovascularly-compromised patients, the responses to acetylcholine, sodium nitroprusside, PACAP, vasoactive intestinal peptide, nicardipine and dihydroergotamine were unaffected by erenumab. CONCLUSION: Erenumab inhibits calcitonin gene-related peptide-induced vasodilatory responses in human middle meningeal arteries, human internal mammary arteries and human coronary arteries. Moreover, erenumab shows functional specificity as no interaction was observed with the relaxant responses to several vasodilators, nor the dihydroergotamine-dependent vasoconstrictor responses."
+      },
+      {
+        "n": 4,
+        "pid": 32259079,
+        "score": 0.6276,
+        "relevant": false,
+        "text": "In 2018, the United States Food and Drug Administration (FDA) approved Aimovig (erenumab) for the prevention of migraine. Erenumab is the first FDA approved antibody therapeutic against a G-protein-coupled receptor, the canonical receptor of calcitonin gene related peptide (CGRP-R). A novel, epitope-focused antigen was created to reconstruct the extracellular domains of the CGRP-R in a stable conformation. Successful inoculation of XenoMouse animals and careful screening yielded multiple candidate molecules for high potency and exquisite selectivity toward the CGRP-R over related receptors. These efforts led to the discovery of erenumab which has demonstrated the desired efficacy and safety profiles in multiple clinical studies for the prevention of migraine. The innovation developed in the discovery of erenumab furthers the ability to target G-coupled protein receptors using antibody approaches."
+      },
+      {
+        "n": 5,
+        "pid": 29263689,
+        "score": 0.6266,
+        "relevant": false,
+        "text": "Migraine is a highly disabling neurological condition, and preventative treatment still remains problematic, due to aspecificity of the majority of the currently available prophylactic drugs. Calcitonin-gene-related peptide (CGRP) plays a crucial role in migraine pathophysiology; agents aimed at blocking its activity have, therefore, been developed in recent years, among which are monoclonal antibodies (mAbs) against CGRP, to prevent migraine. Erenumab is the only mAb that targets the CGRP receptor instead of the ligand, with high specificity and affinity of binding. This review will report on the most recent data on erenumab characteristics and on the results of clinical trials on its employment in the prevention of episodic migraine (4-14 monthly migraine days): one Phase II and two Phase III trials (completed) and one Phase III trial (ongoing). Monthly subcutaneous administration (70 mg or 140 mg) of erenumab vs placebo for 3-6 months showed significantly higher efficacy in reducing the mean"
+      }
+    ]
+  },
+  {
+    "qid": 3886,
+    "question": "What is the mode of administration of AZD8601?",
+    "relevant_ids": [
+      32438492
+    ],
+    "answer": "I don't know. [1] does not provide information about the mode of administration of AZD8601.",
+    "reference": "AZD8601 is administered intradermally.",
+    "idk": true,
+    "cited": [
+      1
+    ],
+    "passages": [
+      {
+        "n": 1,
+        "pid": 20356359,
+        "score": 0.3191,
+        "relevant": false,
+        "text": "differences increased (p < 0.01) as DIARATIO increased indicating incomplete administrative coding as a cause of the differences. The area under the curve of ICDPIC-ISS was lower (0.63 vs. 0.76, p = 0.02). CONCLUSIONS: Despite its great potential convenience, ICPIC-ISS agreed poorly with its conventionally calculated counterpart. Its discriminative power for survival was also significantly lower. Incomplete ICD-9-CM coding was a main cause of these findings. Because this quality of coding is standard in Italy and probably in other European countries, its effects on the performances of other trauma scores based on ICD administrative data deserve further research. Mapping ICD-9-CM code 862.8 to AIS of 6 is an overestimation."
+      },
+      {
+        "n": 2,
+        "pid": 25874001,
+        "score": 0.3179,
+        "relevant": false,
+        "text": "was a 4-week Phase Ib multiple ascending dose, randomized, double-blind, placebo-controlled trial of AZD0530 in AD patients with Mini-Mental State Examination (MMSE) scores ranging from 16 to 26. A total of 24 subjects were recruited in three sequential groups, with each randomized to receive oral AZD0530 at doses of 50 mg, 100 mg, 125 mg, or placebo daily for 4 weeks. The drug:placebo ratio was 3:1. Primary endpoints were safety, tolerability, and cerebrospinal fluid (CSF) penetration of AZD0530. Secondary endpoints included changes in clinical efficacy measures (Alzheimer's Disease Assessment Scale - cognitive subscale, MMSE, Alzheimer's Disease Cooperative Study - Activities of Daily Living Inventory, Neuropsychiatric Inventory, and Clinical Dementia Rating Scale - Sum of Boxes) and regional cerebral glucose metabolism measured by fluorodeoxyglucose positron emission tomography. RESULTS: AZD0530 was generally safe and well tolerated across doses. One subject receiving 125 mg of AZD0530 was discontinued from the study due to"
+      },
+      {
+        "n": 3,
+        "pid": 16573238,
+        "score": 0.3033,
+        "relevant": false,
+        "text": "has a more general role in that it is required for ERAD of both types of substrates. Although p97/Cdc48p is not dedicated exclusively to ERAD, its ability to physically associate with ERAD substrates, with VIMP and with the E3 gp78 suggest that the p97/Cdc48Ufdl/Npl4 complex acts as a coordinator that maintains coupling between the different steps in ERAD."
+      },
+      {
+        "n": 4,
+        "pid": 8371833,
+        "score": 0.298,
+        "relevant": false,
+        "text": "in AADC mRNA levels which is followed by a stable increase in AADC protein. The results suggest that AADC is an enzyme that can be regulated at the level of gene expression. The finding may be of importance in the study of DA transmission and for an improved understanding of this enzyme."
+      },
+      {
+        "n": 5,
+        "pid": 27928026,
+        "score": 0.2819,
+        "relevant": false,
+        "text": "fluid, and brain tissue. Treatment with AZD3759 causes tumor regression in subcutaneous xenograft, leptomeningeal metastasis (LM), and brain metastasis (BM) lung cancer models and prevents the development of BM in nude mice. An early clinical study in patients with BM and LM treated with AZD3759 confirms its BBB-penetrant properties and antitumor activities. Our data demonstrate the potential of AZD3759 for the treatment of BM and LM and support its further clinical evaluation in larger trials."
+      }
+    ]
+  },
+  {
+    "qid": 181,
+    "question": "Is the abnormal dosage of ultraconserved elements disfavored in cancer cells?",
+    "relevant_ids": [
+      25340765
+    ],
+    "answer": "I don't know. [1] discusses metal element status in cancerous patients but does not mention ultraconserved elements.",
+    "reference": "No. Abnormal dosage of ultraconserved elements is highly disfavored in healthy cells but not cancer cells.",
+    "idk": true,
+    "cited": [
+      1
+    ],
+    "passages": [
+      {
+        "n": 1,
+        "pid": 26653737,
+        "score": 0.6179,
+        "relevant": false,
+        "text": "in both genders. Tumour markers, laboratory parameters and metal element concentrations were determined. We found significant difference among the Al concentrations in operated patients compared with controls. Redox active Fe and Cu levels were also elevated slightly in this patient group. P and S concentrations changed in different ways, and Ca levels were slightly lower, than in healthy controls. Because of all above mentioned, examination of metal homeostasis in cancerous patients is necessary to moderate the risk of chemobrain and other redox-related disorders."
+      },
+      {
+        "n": 2,
+        "pid": 26653737,
+        "score": 0.5395,
+        "relevant": false,
+        "text": "Nowadays it has been established that metals and metal-induced oxidative stress act on signal transduction pathways, and are in association with cancer growth and spreading as well as in neurodegenerative disorders. In cases of several neurodegenerative diseases metals, especially Al, can be considered as a risk factor. Frequency of chemotherapy-related cognitive impairment or \"chemobrain\" is mentioned to be significant in literature, although very little is known about the chemotherapy-caused chemobrain and its connection with metal homeostasis alteration. Dysregulation of metal homeostasis can be assumed as one of the key factors in the progression of neurodegeneration. Therefore we were interested in studying metal element status of 27 adult patients in 3 years after their colectomy, 22 outpatients and 10 healthy volunteers in both genders. Tumour markers, laboratory parameters and metal element concentrations were determined. We found significant difference among the Al concentrations in operated patients compared with controls. Redox active Fe"
+      },
+      {
+        "n": 3,
+        "pid": 25505227,
+        "score": 0.5307,
+        "relevant": false,
+        "text": "7.8 years. Crude rates per 1000 person-years for prostate cancer death were 5.6 among selenium nonusers and 10.5 among men who consumed 140 or more μg/day. Crude rates per 1000 person-years were 28.2 vs 23.5 for all-cause mortality and 28.4 vs 29.3 for biochemical recurrence, for nonuse vs highest-dose categories, respectively. In multivariable analyses, men who consumed 1 to 24 μg/day, 25 to 139 μg/day, and 140 or more μg/day of supplemental selenium had a 1.18 (95% confidence interval [CI] = 0.73 to 1.91), 1.33 (95% CI = 0.77 to 2.30), and 2.60-fold (95% CI = 1.44 to 4.70) greater risk of prostate cancer mortality compared with nonusers, respectively, P trend = .001. There was no statistically significant association between selenium supplement use and biochemical recurrence, cardiovascular disease mortality, or overall mortality. CONCLUSION: Selenium supplementation of 140 or more μg/day after diagnosis of nonmetastatic prostate cancer may increase risk of"
+      },
+      {
+        "n": 4,
+        "pid": 17160069,
+        "score": 0.526,
+        "relevant": false,
+        "text": "by supplemental selenium in prostate cancer cells but only slightly induced in RWPE-1 cells. In addition, GPX1 levels are dramatically lower in PC-3 cells as compared to RWPE-1 or LNCaP cells. GPX2 protein and mRNA, however, are only detectable in RWPE-1 cells. Of the three selenium compounds tested (sodium selenite, sodium selenate and selenomethionine), only sodium selenite shows toxicity in a physiological range of selenium concentrations. Notably and in contrast to previous studies, RWPE-1 cells were significantly more sensitive to selenite than either of the prostate cancer cell lines. These results demonstrate that selenoproteins and selenium metabolism are regulated at multiple levels in prostate cells."
+      },
+      {
+        "n": 5,
+        "pid": 15918908,
+        "score": 0.5257,
+        "relevant": false,
+        "text": "Combined effect of vanadium and beta-carotene on rat liver DNA-chain break and Proton induced X-ray emission (PIXE) analysis was studied during a necrogenic dose (200 mg/kg of body weight) of Diethyl Nitrosamine (DENA) induced rat liver carcinogenesis. Morphological and histopathological changes were observed as an end point biomarker. Supplementation of vanadium (0.5 ppm ad libitum) in drinking water and beta-carotene in the basal diet (120 mg/Kg of body weight) were performed four weeks before DENA treatment and continued till the end of the experiment (16 weeks). PIXE analysis revealed the restoration of near normal value of zinc, copper, and iron, which were substantially altered when compared to carcinogen treated groups. Supplementation of both vanadium and beta-carotene four weeks before DENA injection was found to offer significant (64.73%, P < 0.001) protection against generation of single-strand breaks when compared with the carcinogen control counter parts. A significant stabilization of hepatic architecture"
+      }
+    ]
+  },
+  {
+    "qid": 4283,
+    "question": "Is AZD9668 a VEGF mRNA drug?",
+    "relevant_ids": [
+      22197578
+    ],
+    "answer": "I don't know. [1] mentions AZD8601 as being VEGF-A mRNA formulated in biocompatible citrate-buffered saline, but does not explicitly state if it is a VEGF mRNA drug.",
+    "reference": "AZD9668 is a reversible and selective inhibitor of neutrophil elastase.",
+    "idk": true,
+    "cited": [
+      1
+    ],
+    "passages": [
+      {
+        "n": 1,
+        "pid": 32728595,
+        "score": 0.609,
+        "relevant": false,
+        "text": "Therapeutic angiogenesis may improve outcomes in patients with coronary artery disease undergoing surgical revascularization. Angiogenic factors may promote blood vessel growth and regenerate regions of ischemic but viable myocardium. Previous clinical trials of vascular endothelial growth factor A (VEGF-A) gene therapy with DNA or viral vectors demonstrated safety but not efficacy. AZD8601 is VEGF-A165 mRNA formulated in biocompatible citrate-buffered saline and optimized for high-efficiency VEGF-A expression with minimal innate immune response. EPICCURE is an ongoing randomized, double-blind, placebo-controlled study of the safety of AZD8601 in patients with moderately decreased left ventricular function (ejection fraction 30%-50%) undergoing elective coronary artery bypass surgery. AZD8601 3 mg, 30 mg, or placebo is administered as 30 epicardial injections in a 10-min extension of cardioplegia. Injections are targeted to ischemic but viable myocardial regions in each patient using quantitative 15O-water positron emission tomography (PET) imaging (stress myocardial blood flow < 2.3 mL/g/min; resting myocardial blood"
+      },
+      {
+        "n": 2,
+        "pid": 34188445,
+        "score": 0.526,
+        "relevant": false,
+        "text": "maintain at least a 6-month treatment-free interval in Phase 1b studies. OPT-302, an inhibitor of VEGF-C/D, will be tested in phase 3 studies that compare anti-VEGF-A monotherapy against combination therapy with OPT-302. Faricimab is a bispecific anti-VEGF/Ang-2 antibody that upregulates the Tie-2 signaling pathway and promotes vascular stability; it is undergoing phase 3 trials with potential for 12- or 16-week dosing. PAN-90806 is a topical anti-VEGF agent that showed the ability to reduce injection frequency by 79% compared to ranibizumab monotherapy in a phase 1/2a trial. Sustained-release anti-VEGF therapies include the ranibizumab Port Delivery System (in phase 3 studies), GB-102 (Phase 2b), OTX-TKI (phase 1), and Durasert (preclinical). Suprachoroidal delivery of the tyrosine kinase inhibitor, axitinib, is in preclinical studies. Genetic therapies in phase 1 studies include RGX-314 and ADVM-022, which introduce a viral vector that modifies the retina's cellular apparatus to create an anti-VEGF biofactory, potentially serving as a"
+      },
+      {
+        "n": 3,
+        "pid": 16842232,
+        "score": 0.5235,
+        "relevant": false,
+        "text": "two approvals validate anti-VEGF therapy for clinical use, and show how biotech companies are investing on angiogenesis using different approaches, i.e. exploiting protein drugs and oligonucleotide-based therapeutics. Monoclonal antibodies, as well as other high molecular weight products like cytokine-traps, aptamers and short interfering RNA (siRNA), are designed to target VEGF and its receptors. Their design, production and clinical advancement in cancer and other pathological conditions linked to angiogenesis will be specifically addressed in this review."
+      },
+      {
+        "n": 4,
+        "pid": 30504800,
+        "score": 0.5205,
+        "relevant": false,
+        "text": "Capable of mediating efficient transfection and protein production without eliciting innate immune responses, chemically modified mRNA holds great potential to produce paracrine factors at a physiologically beneficial level, in a spatiotemporally controlled manner, and with low toxicity. Although highly promising in cardiovascular medicine and wound healing, effects of this emerging therapeutic on the microvasculature and its bioactivity in disease settings remain poorly understood. Here, we longitudinally and comprehensively characterize microvascular responses to AZD8601, a modified mRNA encoding vascular endothelial growth factor A (VEGF-A), in vivo. Using multi-parametric photoacoustic microscopy, we show that intradermal injection of AZD8601 formulated in a biocompatible vehicle results in pronounced, sustained and dose-dependent vasodilation, blood flow upregulation, and neovessel formation, in striking contrast to those induced by recombinant human VEGF-A protein, a non-translatable variant of AZD8601, and citrate/saline vehicle. Moreover, we evaluate the bioactivity of AZD8601 in a mouse model of diabetic wound healing in vivo."
+      },
+      {
+        "n": 5,
+        "pid": 25939061,
+        "score": 0.5136,
+        "relevant": false,
+        "text": "lost the T790M mutation despite the presence of the underlying EGFR activating mutation. Our findings provide insight into the diversity of mechanisms through which tumors acquire resistance to AZD9291 and highlight the need for therapies that are able to overcome resistance mediated by the EGFR C797S mutation."
+      }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+guard: OK - no forbidden libraries, classes or pretrained weights
+[MAE] masked patches per image: min=48 max=48 (all 512 images), 512/512 distinct masks, new mask every call: True
+[MAE] loss on masked patches only: changing visible predictions by 1e3 changes loss by 0.0e+00; matches manual masked mean: True
+[VAE] KL over 100,000 random (mu, log s^2): min=4.932e-08 >= 0: True
+[VAE] KL at mu=0, log s^2=0: [0.0, 0.0, 0.0, 0.0] (exactly 0): True
+[VAE] shapes: x (8,1,28,28) -> mu, logvar (8,16) -> logits (8,1,28,28): True
+[DDPM] alpha_bar_T = 4.036e-05 (expected ~4e-5); sqrt(alpha_bar_T) = 0.0064
+[DDPM] x_999 statistics: mean=-0.0076, std=1.0002, corr(x_999, x_0)=+0.0055, corr(x_999, eps)=1.0000 -> pure noise: True
+[DDPM] forward-noising figure: results/figures/c_ddpm_forward_noising.png (t=999 panel)
+[RAG] 79332 chunks, longest = 150 words (<= 150): True; consecutive chunks share exactly 30 words: True
+[RAG] embedding norms: min=1.000000 max=1.000000 over 79332 chunks: all 1: True; padding ignored by mean pooling: True
+[RAG] perfect retriever: hit@1=1.0, recall@1=1.0, hit@5=1.0, recall@5=1.0, hit@10=1.0, recall@10=1.0, mrr@10=1.0

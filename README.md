@@ -89,18 +89,45 @@ Both write into the single `results/human_eval.csv`.
 See [`results/tables.md`](results/tables.md) (Tables 1–5), [`results/analysis.md`](results/analysis.md) (E.1–E.7),
 and [`results/samples.md`](results/samples.md) (five RAG examples).
 
-| | |
+| | Headline result |
 |---|---|
-| MAE | ![](results/figures/a_mae_pretrain_loss.png) ![](results/figures/a_mae_reconstructions.png) ![](results/figures/a_mae_confusion_matrix.png) |
-| VAE | ![](results/figures/b_vae_loss.png) ![](results/figures/b_vae_reconstructions.png) ![](results/figures/b_vae_samples.png) ![](results/figures/b_vae_interpolation.png) |
-| DDPM | ![](results/figures/c_ddpm_forward_noising.png) ![](results/figures/c_ddpm_samples_40x8.png) ![](results/figures/c_ddpm_denoising.png) |
-| RAG | ![](results/figures/d_rag_recall_at_k.png) |
+| MAE | Few-label probe (160 labels): **48.7 %** test accuracy (52.9 % on standardised features), chance 10 % |
+| VAE | Test negative ELBO **133.6 nats** = 110.8 reconstruction + 22.8 KL |
+| DDPM | Blind recognisability test (AI rater): **25 / 40** characters identified |
+| RAG retrieval | Hit@10 **0.861**, Recall@10 **0.602**, MRR@10 **0.706** (707 test questions) |
+| RAG generation | ROUGE-L **0.268**, citation precision **0.671**, "I don't know" rate 14 % (100 questions) |
+
+### Part A – Masked autoencoder
+<img src="results/figures/a_mae_reconstructions.png" width="100%">
+<p float="left">
+  <img src="results/figures/a_mae_pretrain_loss.png" width="49%">
+  <img src="results/figures/a_mae_confusion_matrix.png" width="49%">
+</p>
+
+### Part B – Variational autoencoder
+<img src="results/figures/b_vae_reconstructions.png" width="100%">
+<p float="left">
+  <img src="results/figures/b_vae_samples.png" width="49%">
+  <img src="results/figures/b_vae_loss.png" width="49%">
+</p>
+<img src="results/figures/b_vae_interpolation.png" width="100%">
+
+### Part C – Diffusion
+<img src="results/figures/c_ddpm_forward_noising.png" width="100%">
+<img src="results/figures/c_ddpm_denoising.png" width="100%">
+<details><summary>40 × 8 sample grid (click to expand)</summary>
+<img src="results/figures/c_ddpm_samples_40x8.png" width="70%">
+</details>
+
+### Part D – RAG
+<img src="results/figures/d_rag_recall_at_k.png" width="70%">
 
 ### App screenshots
-| MAE | VAE | Diffusion | RAG |
-|---|---|---|---|
-| ![](results/figures/app_mae.png) | ![](results/figures/app_vae.png) | ![](results/figures/app_diffusion.png) | ![](results/figures/app_rag.png) |
-
+| MAE | VAE |
+|---|---|
+| <img src="results/figures/app_mae.png" width="100%"> | <img src="results/figures/app_vae.png" width="100%"> |
+| **Diffusion** | **RAG** |
+| <img src="results/figures/app_diffusion.png" width="100%"> | <img src="results/figures/app_rag.png" width="100%"> |
 ## Correctness checks (Section 3.6)
 
 Output of `make checks` (full file: `results/checks.txt`):
