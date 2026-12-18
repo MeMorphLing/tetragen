@@ -1,4 +1,4 @@
-# Four ways to generate: MAE Â· VAE Â· DDPM Â· RAG
+# TetraGen: four ways to generate (MAE · VAE · DDPM · RAG)
 
 Assignment 04 (Generative AI) as one Python monorepo: a masked autoencoder on satellite images, a VAE and a
 class-conditional DDPM on handwritten Urdu characters, retrieval-augmented generation on BioASQ, and one
@@ -12,7 +12,7 @@ Gradio app that runs all four.
 | D | MiniLM bi-encoder (own pooling, own index, matmul search) + Qwen2.5-1.5B-Instruct | BioASQ mini | Hit/Recall@k, MRR@10, ROUGE-L, citation precision |
 
 **Trained weights:** https://huggingface.co/latent-hassan/tetragen (not committed to git).
-**Blog:** _<Medium link>_ Â· **LinkedIn:** _<post link>_
+**Blog:** _<Medium link>_ · **LinkedIn:** _<post link>_
 **Team:** Muhammad Hassan Tahir (22F-3177), single-member project. Every "member 2" field in the brief is marked n/a.
 
 ---
@@ -22,11 +22,11 @@ Gradio app that runs all four.
 ```
 starter/            given files, unchanged (eurosat.py, uhat.py, bioasq.py, viz.py, check_starter.py)
 common/             shared code: paths, cached data access, utils, plots, report, human-eval CSV, import guard
-part_a_mae/         config Â· model Â· pretrain (A.1) Â· reconstruct (A.2) Â· classifier (A.3-A.4) Â· checks
-part_b_vae/         config Â· model Â· train (B.3) Â· visualize (B.4) Â· checks
-part_c_diffusion/   config Â· model (U-Net constructor) Â· schedule (C.1, C.2, C.4) Â· train (C.3) Â· sample (C.5) Â· blind_test Â· checks
-part_d_rag/         config Â· models Â· chunking (D.1) Â· embed (D.2) Â· search (D.3) Â· metrics Â· eval_retrieval (D.4)
-                    generate (D.5-D.6) Â· eval_generation Â· qualitative (4.7, E.6) Â· human_review Â· checks
+part_a_mae/         config · model · pretrain (A.1) · reconstruct (A.2) · classifier (A.3-A.4) · checks
+part_b_vae/         config · model · train (B.3) · visualize (B.4) · checks
+part_c_diffusion/   config · model (U-Net constructor) · schedule (C.1, C.2, C.4) · train (C.3) · sample (C.5) · blind_test · checks
+part_d_rag/         config · models · chunking (D.1) · embed (D.2) · search (D.3) · metrics · eval_retrieval (D.4)
+                    generate (D.5-D.6) · eval_generation · qualitative (4.7, E.6) · human_review · checks
 results/            figures/, tables.md, checks.txt, rag_answers.jsonl, human_eval.csv, analysis.md, samples.md, metrics/
 app/                Gradio front end (F.1)
 tests/              offline end-to-end smoke test (synthetic data, tiny models)
@@ -36,14 +36,14 @@ notebooks/          run_kaggle.ipynb - full GPU run + weight upload
 Conventions:
 - Hyperparameters live only in each part's `config.py`, copied from the brief.
 - Every script runs from the repo root as `python -m <part>.<script>`.
-- All outputs go to `results/` (figures â‰¥ 2160 px wide) and `checkpoints/`.
+- All outputs go to `results/` (figures ≥ 2160 px wide) and `checkpoints/`.
 - Every number in `results/tables.md` is read from `results/metrics/*.json`, which the runs write themselves.
 
 ## Setup
 
 ```bash
 git clone https://github.com/MeMorphLing/tetragen.git && cd tetragen
-pip install -e ".[dev]"
+pip install -r requirements.txt      # or: pip install -e ".[dev]" (adds the ruff linter)
 # UHaT: download data.zip (https://zenodo.org/records/3670611) and unzip into starter/data/uhat/
 # EuroSAT and BioASQ download automatically from Hugging Face.
 ```
@@ -53,12 +53,12 @@ pip install -e ".[dev]"
 | Command | What it does | Approx. time on a T4 |
 |---|---|---|
 | `make task0` | Task 0: unchanged `check_starter.py`, output in `results/task0_output.txt` | minutes |
-| `make a` | MAE pre-training (100 ep) â†’ reconstructions â†’ few-label probe + confusion matrix | |
-| `make b` | VAE training (30 ep), loss curves â†’ reconstructions, 64 samples, interpolation | |
-| `make c` | DDPM training (40 ep) â†’ forward noising, 40 Ã— 8 grid, denoising â†’ blind-test sheet | longest |
-| `make d` | chunk + embed â†’ retrieval metrics â†’ 100 answers â†’ generation metrics â†’ samples â†’ review sheet | |
-| `make checks` | correctness checks of Section 3.6 â†’ `results/checks.txt` | seconds |
-| `make report` | Tables 1â€“5 â†’ `results/tables.md`, numbers for the analysis â†’ `results/analysis_evidence.md` | seconds |
+| `make a` | MAE pre-training (100 ep) → reconstructions → few-label probe + confusion matrix | |
+| `make b` | VAE training (30 ep), loss curves → reconstructions, 64 samples, interpolation | |
+| `make c` | DDPM training (40 ep) → forward noising, 40 × 8 grid, denoising → blind-test sheet | longest |
+| `make d` | chunk + embed → retrieval metrics → 100 answers → generation metrics → samples → review sheet | |
+| `make checks` | correctness checks of Section 3.6 → `results/checks.txt` | seconds |
+| `make report` | Tables 1–5 → `results/tables.md`, numbers for the analysis → `results/analysis_evidence.md` | seconds |
 | `make app` | Gradio app (`make app APP_ARGS=--share` for a public link) | |
 | `make smoke` | full pipeline on synthetic data with tiny models, CPU, no downloads | ~15 min CPU |
 
@@ -86,7 +86,7 @@ Both write into the single `results/human_eval.csv`.
 
 ## Results
 
-See [`results/tables.md`](results/tables.md) (Tables 1â€“5), [`results/analysis.md`](results/analysis.md) (E.1â€“E.7),
+See [`results/tables.md`](results/tables.md) (Tables 1–5), [`results/analysis.md`](results/analysis.md) (E.1–E.7),
 and [`results/samples.md`](results/samples.md) (five RAG examples).
 
 | | |
@@ -114,7 +114,7 @@ Output of `make checks` (full file: `results/checks.txt`):
 `python -m common.guard` runs before every `make a|b|c|d`. It statically fails the build on:
 - timm, sentence-transformers, scikit-learn, any vector database, LangChain/LlamaIndex
 - transformers ViT/ViTMAE classes, and any diffusers scheduler, pipeline or autoencoder
-- `from_pretrained` anywhere in Parts Aâ€“C
+- `from_pretrained` anywhere in Parts A–C
 - `diffusers` outside Part C, and `transformers` outside Part D
 
 Specifically:
@@ -127,17 +127,19 @@ Specifically:
 | Where | Decision | Why |
 |---|---|---|
 | A | `TransformerEncoderLayer(norm_first=True, activation="gelu", dropout=0)` | ViT/MAE design. The brief's "followed by LayerNorm" is the pre-norm layout. MAE uses no dropout. |
-| A | decoder feed-forward width 512 | not given in the brief; standard 4 Ã— width |
+| A | decoder feed-forward width 512 | not given in the brief; standard 4 × width |
 | A | MSE in fp32, AMP fp16 elsewhere | stable loss under mixed precision |
-| B | KL written as Â½Î£(Î¼Â² + expm1(log ÏƒÂ²) âˆ’ log ÏƒÂ²) | identical to the brief's formula, but never returns tiny negative values from float32 cancellation (check: KL â‰¥ 0) |
-| B | test ELBO: single-sample estimate with a fixed noise seed; reconstructions decode Î¼ | reproducible numbers; standard visualisation |
-| C | schedule tables indexed by the real step t = 0..T (á¾±â‚€ = 1) | code reads exactly like the equations; t âˆˆ {1..T} is fed to the U-Net |
-| C | EMA of weights (decay 0.999) used for sampling | from Ho et al. (2020). It changes neither the architecture, the loss nor Algorithms 1â€“2; set `ema_decay=0` to disable. |
+| B | KL written as ½Σ(μ² + expm1(log σ²) − log σ²) | identical to the brief's formula, but never returns tiny negative values from float32 cancellation (check: KL ≥ 0) |
+| B | test ELBO: single-sample estimate with a fixed noise seed; reconstructions decode μ | reproducible numbers; standard visualisation |
+| C | schedule tables indexed by the real step t = 0..T (ᾱ₀ = 1) | code reads exactly like the equations; t ∈ {1..T} is fed to the U-Net |
+| C | EMA of weights (decay 0.999) used for sampling | from Ho et al. (2020). It changes neither the architecture, the loss nor Algorithms 1–2; set `ema_decay=0` to disable. |
 | D | chunks are 150-word windows, stride 120; the last window ends at the end of the abstract | at most 150 words, exactly 30 shared words, no duplicate tails |
 | D | citation markers like `[2]` are removed before ROUGE-L (with stemming) | they are not answer content |
 | D | answer counted as "I don't know" if it says so or says the passages do not contain the answer | Section 3.5 definition |
 | D | batched greedy decoding, left padding, at most 256 new tokens, chat template | D.5 |
+| D | prompt v2: the citation rule is repeated after the question; chosen over v1 on 100 **training-split** questions (citing answers 46% → 98%, correct citations 53 → 100), test set untouched | small models follow end-of-prompt instructions more reliably |
+| A | extra probe on standardised features (BatchNorm without affine, as in the MAE paper App. A.2); the spec-literal probe stays the primary result | conditioning of the 200-step linear probe |
 
-All four parts are independent: Part A uses `seed=42` and the fixed 160-image subset from `few_label_indices`, and Parts Bâ€“D are fully seeded.
+All four parts are independent: Part A uses `seed=42` and the fixed 160-image subset from `few_label_indices`, and Parts B–D are fully seeded.
 
 > **Medical notice:** Part D answers research questions for learning purposes only. *For educational use only. Not medical advice.*

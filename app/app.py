@@ -137,7 +137,7 @@ def build() -> gr.Blocks:
     uhat_names = load_uhat("train")[2]
     n_test = len(load_eurosat("test")[1])
     with gr.Blocks(title="GenAI A04 - four ways to generate") as demo:
-        gr.Markdown("# Four ways to generate\nMAE Â· VAE Â· DDPM Â· RAG - all models trained/run for Assignment 04.")
+        gr.Markdown("# Four ways to generate\nMAE · VAE · DDPM · RAG - all models trained/run for Assignment 04.")
         with gr.Tab("MAE - satellite tiles"):
             with gr.Row():
                 idx = gr.Slider(0, n_test - 1, value=0, step=1, label="EuroSAT test tile")
