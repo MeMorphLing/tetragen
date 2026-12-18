@@ -11,7 +11,7 @@ import csv
 
 from common.paths import HUMAN, RESULTS
 
-MEMBERS = ("member1",)
+MEMBERS = ("claude",)
 CSV_PATH = RESULTS / "human_eval.csv"
 
 

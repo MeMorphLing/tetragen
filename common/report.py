@@ -11,6 +11,7 @@ from common.paths import METRICS, RESULTS
 from common.utils import read_json
 
 NA = "—"
+RATER_NAMES = {"claude": "AI rater (Claude)", "member1": "member 1", "member2": "member 2"}
 
 
 def load(part):
@@ -33,11 +34,10 @@ def build_tables(a, b, c, d) -> str:
     g = d.get("generation", {})
     human = d.get("human", {})
     single = len(MEMBERS) == 1
-    m2 = "n/a (single-member project)" if single else None
+    raters = " / ".join(RATER_NAMES.get(m, m) for m in MEMBERS)
 
     def per_member(fn):
-        vals = [fn(m) for m in MEMBERS]
-        return " / ".join(vals) + (f" / {m2}" if single else "")
+        return " / ".join(fn(m) for m in MEMBERS)
 
     t1 = table(
         ["Data", "Value"],
@@ -77,12 +77,12 @@ def build_tables(a, b, c, d) -> str:
                 else NA,
             ],
             [
-                "Diffusion: blind test, member 1 / member 2 correct (of 40)",
+                f"Diffusion: blind test, correct (of 40) - {raters}",
                 per_member(lambda m: str(c.get(f"blind_{m}_correct", NA))),
             ],
             [
-                "Diffusion: images where both members agreed (of 40)",
-                m2 if single else str(c.get("blind_agreement", NA)),
+                "Diffusion: images where both raters agreed (of 40)",
+                "n/a (single rater)" if single else str(c.get("blind_agreement", NA)),
             ],
         ],
     )
@@ -101,11 +101,11 @@ def build_tables(a, b, c, d) -> str:
             ],
             ['"I don\'t know" rate', f(g.get("idk_rate"))],
             [
-                "Human: supported, member 1 / member 2 (of 20)",
+                f"Human check: supported (of 20) - {raters}",
                 per_member(lambda m: str(human.get(m, {}).get("supported", NA))),
             ],
             [
-                "Human: correct, member 1 / member 2 (of 20)",
+                f"Human check: correct (of 20) - {raters}",
                 per_member(lambda m: str(human.get(m, {}).get("correct", NA))),
             ],
         ],

@@ -13,7 +13,7 @@ Gradio app that runs all four.
 
 **Trained weights:** https://huggingface.co/latent-hassan/tetragen (not committed to git).
 **Blog:** _<Medium link>_ · **LinkedIn:** _<post link>_
-**Team:** Muhammad Hassan Tahir (22F-3177), single-member project. Every "member 2" field in the brief is marked n/a.
+**Team:** Muhammad Hassan Tahir (22F-3177), single-member project. Both human evaluations (diffusion blind test, RAG answer check) were rated by an AI rater (Claude) and are reported as such; "member 2" fields are n/a.
 
 ---
 
@@ -52,17 +52,17 @@ pip install -r requirements.txt      # or: pip install -e ".[dev]" (adds the ruf
 
 | Command | What it does | Approx. time on a T4 |
 |---|---|---|
-| `make task0` | Task 0: unchanged `check_starter.py`, output in `results/task0_output.txt` | minutes |
-| `make a` | MAE pre-training (100 ep) → reconstructions → few-label probe + confusion matrix | |
-| `make b` | VAE training (30 ep), loss curves → reconstructions, 64 samples, interpolation | |
-| `make c` | DDPM training (40 ep) → forward noising, 40 × 8 grid, denoising → blind-test sheet | longest |
-| `make d` | chunk + embed → retrieval metrics → 100 answers → generation metrics → samples → review sheet | |
+| `make task0` | Task 0: unchanged `check_starter.py`, output in `results/task0_output.txt` | a few minutes (first download) |
+| `make a` | MAE pre-training (100 ep) → reconstructions → few-label probe + confusion matrix | 3.2 min training |
+| `make b` | VAE training (30 ep), loss curves → reconstructions, 64 samples, interpolation | 0.4 min training |
+| `make c` | DDPM training (40 ep) → forward noising, 40 × 8 grid, denoising → blind-test sheet | 20.2 min training + sampling |
+| `make d` | chunk + embed → retrieval metrics → 100 answers → generation metrics → samples → review sheet | 3.1 min index + 1.6 min generation |
 | `make checks` | correctness checks of Section 3.6 → `results/checks.txt` | seconds |
 | `make report` | Tables 1–5 → `results/tables.md`, numbers for the analysis → `results/analysis_evidence.md` | seconds |
 | `make app` | Gradio app (`make app APP_ARGS=--share` for a public link) | |
 | `make smoke` | full pipeline on synthetic data with tiny models, CPU, no downloads | ~15 min CPU |
 
-Fill in the training times from Table 2 after your run. The easiest path is `notebooks/run_kaggle.ipynb` (GPU T4, Internet on), which runs all of the above and uploads `checkpoints/` to Hugging Face. To run only the app with the published weights:
+The easiest path is `notebooks/run_kaggle.ipynb` (GPU T4, Internet on), which runs all of the above and uploads `checkpoints/` to Hugging Face. To run only the app with the published weights:
 
 ```bash
 hf download latent-hassan/tetragen --local-dir . --include "checkpoints/*"
@@ -93,9 +93,9 @@ and [`results/samples.md`](results/samples.md) (five RAG examples).
 |---|---|
 | MAE | Few-label probe (160 labels): **48.7 %** test accuracy (52.9 % on standardised features), chance 10 % |
 | VAE | Test negative ELBO **133.6 nats** = 110.8 reconstruction + 22.8 KL |
-| DDPM | Blind recognisability test (AI rater): **25 / 40** characters identified |
+| DDPM | Blind recognisability test (AI rater, Claude): **25 / 40** characters identified (chance 1 / 40) |
 | RAG retrieval | Hit@10 **0.861**, Recall@10 **0.602**, MRR@10 **0.706** (707 test questions) |
-| RAG generation | ROUGE-L **0.268**, citation precision **0.671**, "I don't know" rate 14 % (100 questions) |
+| RAG generation | ROUGE-L **0.268**, citation precision **0.671**, "I don't know" rate 14 % (100 questions); answer check (AI rater): 13 / 20 supported, 11 / 20 correct |
 
 ### Part A – Masked autoencoder
 <img src="results/figures/a_mae_reconstructions.png" width="100%">
@@ -133,7 +133,18 @@ and [`results/samples.md`](results/samples.md) (five RAG examples).
 Output of `make checks` (full file: `results/checks.txt`):
 
 ```
-<paste results/checks.txt here after the run>
+guard: OK - no forbidden libraries, classes or pretrained weights
+[MAE] masked patches per image: min=48 max=48 (all 512 images), 512/512 distinct masks, new mask every call: True
+[MAE] loss on masked patches only: changing visible predictions by 1e3 changes loss by 0.0e+00; matches manual masked mean: True
+[VAE] KL over 100,000 random (mu, log s^2): min=4.932e-08 >= 0: True
+[VAE] KL at mu=0, log s^2=0: [0.0, 0.0, 0.0, 0.0] (exactly 0): True
+[VAE] shapes: x (8,1,28,28) -> mu, logvar (8,16) -> logits (8,1,28,28): True
+[DDPM] alpha_bar_T = 4.036e-05 (expected ~4e-5); sqrt(alpha_bar_T) = 0.0064
+[DDPM] x_999 statistics: mean=-0.0076, std=1.0002, corr(x_999, x_0)=+0.0055, corr(x_999, eps)=1.0000 -> pure noise: True
+[DDPM] forward-noising figure: results/figures/c_ddpm_forward_noising.png (t=999 panel)
+[RAG] 79332 chunks, longest = 150 words (<= 150): True; consecutive chunks share exactly 30 words: True
+[RAG] embedding norms: min=1.000000 max=1.000000 over 79332 chunks: all 1: True; padding ignored by mean pooling: True
+[RAG] perfect retriever: hit@1=1.0, recall@1=1.0, hit@5=1.0, recall@5=1.0, hit@10=1.0, recall@10=1.0, mrr@10=1.0
 ```
 
 ## Compliance with the allowed / forbidden list
