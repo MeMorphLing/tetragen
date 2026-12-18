@@ -22,7 +22,9 @@ class RAGConfig:
     # engineering choices (not in the brief)
     embed_batch: int = 256
     gen_batch: int = 8
+    prompt_version: str = "v1"  # chosen on training-split questions (see generate --dev)
+    n_dev: int = 100  # training questions used to choose the prompt
 
 
-CFG = smoke(RAGConfig(), n_generate=12, n_human=4, gen_batch=4, max_new_tokens=24)
+CFG = smoke(RAGConfig(), n_generate=12, n_human=4, gen_batch=4, max_new_tokens=24, n_dev=6)
 NOTICE = "For educational use only. Not medical advice."

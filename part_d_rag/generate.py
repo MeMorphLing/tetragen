@@ -5,6 +5,7 @@ Run: python -m part_d_rag.generate      ->  results/rag_answers.jsonl
 
 import json
 import re
+import sys
 
 import torch
 
@@ -30,13 +31,23 @@ SYSTEM_PROMPT = (
 )
 
 
-def build_messages(question: str, passages: list[dict]) -> list[dict]:
+# v1: rules in the system message only.
+# v2: the same rules, plus a short reminder after the question (small models follow instructions
+#     placed at the end of the prompt more reliably). Chosen on training-split questions only.
+REMINDER = (
+    "\n\nAnswer in one to three sentences using only the passages above, and cite the supporting "
+    f"passage numbers in square brackets, e.g. [1] or [2][3]. If they do not contain the answer, reply exactly: {IDK}"
+)
+PROMPT_VERSIONS = ("v1", "v2")
+
+
+def build_messages(question: str, passages: list[dict], version: str = CFG.prompt_version) -> list[dict]:
     context = "\n\n".join(f"[{i}] {p['text']}" for i, p in enumerate(passages, start=1))
-    user = f"Passages:\n{context}\n\nQuestion: {question}"
+    user = f"Passages:\n{context}\n\nQuestion: {question}" + (REMINDER if version == "v2" else "")
     return [{"role": "system", "content": SYSTEM_PROMPT}, {"role": "user", "content": user}]
 
 
-_CITE = re.compile(r"\[(\d+(?:\s*(?:,|-|â€“)\s*\d+)*)\]")
+_CITE = re.compile(r"\[(\d+(?:\s*(?:,|-|–)\s*\d+)*)\]")
 
 
 def parse_citations(answer: str) -> list[int]:
@@ -44,8 +55,8 @@ def parse_citations(answer: str) -> list[int]:
     out = []
     for group in _CITE.findall(answer):
         for part in re.split(r"\s*,\s*", group):
-            if re.search(r"[-â€“]", part):
-                a, b = (int(x) for x in re.split(r"\s*[-â€“]\s*", part))
+            if re.search(r"[-–]", part):
+                a, b = (int(x) for x in re.split(r"\s*[-–]\s*", part))
                 out += list(range(a, b + 1))
             else:
                 out.append(int(part))
@@ -56,7 +67,7 @@ _IDK = re.compile(r"\bi (?:do not|don't|dont) know\b|passages? (?:do|does) not (
 
 
 def is_idk(answer: str) -> bool:
-    return bool(_IDK.search(answer.replace("â€™", "'")))
+    return bool(_IDK.search(answer.replace("’", "'")))
 
 
 def strip_citations(answer: str) -> str:
@@ -66,8 +77,9 @@ def strip_citations(answer: str) -> str:
 class RAG:
     """Retriever + generator. Used by the evaluation scripts and by the web app."""
 
-    def __init__(self, device):
+    def __init__(self, device, prompt_version: str = CFG.prompt_version):
         self.device = device
+        self.prompt_version = prompt_version
         self.enc_tok, self.encoder = models.load_encoder(device)
         self.retriever = Retriever(device)
         self.gen_tok, self.generator = models.load_generator(device)
@@ -79,7 +91,9 @@ class RAG:
     @torch.no_grad()
     def generate(self, questions: list[str], passages: list[list[dict]]) -> list[str]:
         prompts = [
-            self.gen_tok.apply_chat_template(build_messages(q, p), tokenize=False, add_generation_prompt=True)
+            self.gen_tok.apply_chat_template(
+                build_messages(q, p, self.prompt_version), tokenize=False, add_generation_prompt=True
+            )
             for q, p in zip(questions, passages)
         ]
         answers = []
@@ -144,16 +158,31 @@ def read_jsonl(path):
         return [json.loads(line) for line in f]
 
 
-def main():
+def dev_path(version: str):
+    return RESULTS / f"rag_answers_dev_{version}.jsonl"
+
+
+def main(argv=None):
+    """python -m part_d_rag.generate                  -> first 100 TEST questions (D.6), CFG.prompt_version
+    python -m part_d_rag.generate --dev v1|v2       -> first 100 TRAIN questions, for choosing the prompt"""
+    argv = sys.argv[1:] if argv is None else argv
     device = get_device()
+    if argv[:1] == ["--dev"]:
+        version = argv[1]
+        assert version in PROMPT_VERSIONS, version
+        _, questions = load_bioasq("train")
+        rows = records(RAG(device, version), questions[: CFG.n_dev])
+        write_jsonl(rows, dev_path(version))
+        print(f"wrote {len(rows)} dev answers (train split, prompt {version}) to {dev_path(version)}")
+        return
     _, questions = load_bioasq("test")
     qs = questions[: CFG.n_generate]  # the first 100 test questions
     rag = RAG(device)
     with timer() as t:
         rows = records(rag, qs)
     write_jsonl(rows, ANSWERS)
-    print(f"wrote {len(rows)} answers to {ANSWERS} ({t['minutes']} min)")
-    update_metrics("part_d", generation_minutes=t["minutes"])
+    print(f"wrote {len(rows)} answers to {ANSWERS} with prompt {CFG.prompt_version} ({t['minutes']} min)")
+    update_metrics("part_d", generation_minutes=t["minutes"], prompt_version=CFG.prompt_version)
 
 
 if __name__ == "__main__":
